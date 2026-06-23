@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>forms</title>
+    </head>
+    <body>
+        <h2>Forms:</h2>
+        <forms>
+            <fieldset>
+                <legend>Informatio</legend>
+                <label for="user">user:</label>
+                <input type="text" id="user"  />
+                <br  />
+                <label
+            </fieldset>
+        </forms>
+    </body>
+</html>
