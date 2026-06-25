@@ -1,0 +1,83 @@
+<!doctype html>
+<!-- saved from url=(0033)http://127.0.0.1:5500/SignUp.html -->
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Sign Up Form</title>
+    <style>
+      body {
+        background-image: url(image-2.jpg);
+      }
+
+      .form-area {
+        height: 550px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      form {
+        width: 350px;
+        height: 400px;
+        justify-content: center;
+        border-radius: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-decoration: underline;
+      }
+
+      form > h2 {
+        text-align: center;
+        text-decoration: underline;
+        font-weight: bolder;
+      }
+      form > input {
+        height: 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+      }
+      .submit-buttons {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+      button {
+        margin-top: 5px;
+        width: 120px;
+        height: 40px;
+        background-color: lab(from color lightness channel_a channel_b alpha);
+        border-radius: 10px;
+        border: none;
+        font-weight: bold;
+        font-size: 15px;
+      }
+
+      button:hover {
+        background-color: purple;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-area">
+      <form>
+        <h1>SIGN UP FORM</h1>
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="name" />
+
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="email" />
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" />
+
+        <label for="cpass">Confirm Password</label>
+        <input type="password" id="cpass" name="cpass" />
+
+        <button type="submit">Sign Up</button>
+        <a href="http://127.0.0.1:5500/signin.html">Alread User? Go to Login</a>
+      </form>
+    </div>
+  </body>
+</html>
